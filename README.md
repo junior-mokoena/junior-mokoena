@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Junior 👋
 
 <!--
 **junior-mokoena/junior-mokoena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Aspiring Cybersecurity Analyst | Occupational Certificate: Cybersecurity Analyst (NQF 5), in progress
+- ️️️️️ Tools: JavaScript, Python, SQL, Git
+- 🌱 Learning: testing and deployment
+- 📫 LinkedIn: linkedin.com/in/junior-mokoena
